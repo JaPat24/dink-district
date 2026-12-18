@@ -1,0 +1,1 @@
+import{l as e}from"./chunk-ZSOCVAT7--Q_mGPOy.js";e();var t={name:`btree_gist`,setup:async(e,t)=>({bundlePath:new URL(new URL(`btree_gist.tar-eh06eJOV.gz`,import.meta.url).href,``+import.meta.url)})};export{t as btree_gist};
